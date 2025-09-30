@@ -1,0 +1,57 @@
+
+.bg-gradient-primary {
+  background: linear-gradient(90deg, #1976d2 0%, #6a1b9a 100%);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(26, 35, 126, 0.12);
+}
+.header__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+.header__title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.header__nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.header__link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.header__link:hover {
+  color: #ffeb3b;
+}
+.header__search {
+  display: flex;
+  align-items: center;
+}
+.header__search-input {
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  outline: none;
+}
+.header__search-btn {
+  padding: 0.3rem 0.9rem;
+  border-radius: 0 4px 4px 0;
+  border: none;
+  background: #1565c0;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.header__search-btn:hover {
+  background: #0d47a1;
+}
